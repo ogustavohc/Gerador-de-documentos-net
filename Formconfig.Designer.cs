@@ -123,7 +123,7 @@
             txtCNPJ.Margin = new Padding(4, 3, 4, 3);
             txtCNPJ.Name = "txtCNPJ";
             txtCNPJ.Size = new Size(224, 23);
-            txtCNPJ.TabIndex = 41;
+            txtCNPJ.TabIndex = 10;
             // 
             // label14
             // 
@@ -141,7 +141,7 @@
             txtCEP.Margin = new Padding(4, 3, 4, 3);
             txtCEP.Name = "txtCEP";
             txtCEP.Size = new Size(224, 23);
-            txtCEP.TabIndex = 39;
+            txtCEP.TabIndex = 9;
             // 
             // label13
             // 
@@ -160,7 +160,7 @@
             cbEstado.Location = new Point(16, 431);
             cbEstado.Name = "cbEstado";
             cbEstado.Size = new Size(224, 23);
-            cbEstado.TabIndex = 38;
+            cbEstado.TabIndex = 6;
             // 
             // label11
             // 
@@ -178,7 +178,7 @@
             txtCidade.Margin = new Padding(4, 3, 4, 3);
             txtCidade.Name = "txtCidade";
             txtCidade.Size = new Size(224, 23);
-            txtCidade.TabIndex = 35;
+            txtCidade.TabIndex = 5;
             // 
             // label4
             // 
@@ -196,7 +196,7 @@
             txtBairro.Margin = new Padding(4, 3, 4, 3);
             txtBairro.Name = "txtBairro";
             txtBairro.Size = new Size(224, 23);
-            txtBairro.TabIndex = 33;
+            txtBairro.TabIndex = 4;
             // 
             // label10
             // 
@@ -214,7 +214,7 @@
             txtRua.Margin = new Padding(4, 3, 4, 3);
             txtRua.Name = "txtRua";
             txtRua.Size = new Size(224, 23);
-            txtRua.TabIndex = 29;
+            txtRua.TabIndex = 3;
             // 
             // label9
             // 
@@ -232,7 +232,7 @@
             txtTelefone.Margin = new Padding(4, 3, 4, 3);
             txtTelefone.Name = "txtTelefone";
             txtTelefone.Size = new Size(224, 23);
-            txtTelefone.TabIndex = 28;
+            txtTelefone.TabIndex = 7;
             // 
             // label5
             // 
@@ -250,7 +250,7 @@
             txtEmail.Margin = new Padding(4, 3, 4, 3);
             txtEmail.Name = "txtEmail";
             txtEmail.Size = new Size(224, 23);
-            txtEmail.TabIndex = 32;
+            txtEmail.TabIndex = 8;
             // 
             // label6
             // 
@@ -277,7 +277,7 @@
             btnSalvar.Location = new Point(16, 623);
             btnSalvar.Name = "btnSalvar";
             btnSalvar.Size = new Size(133, 57);
-            btnSalvar.TabIndex = 5;
+            btnSalvar.TabIndex = 11;
             btnSalvar.Text = "Salvar";
             btnSalvar.UseVisualStyleBackColor = true;
             btnSalvar.Click += btnSalvar_Click;
@@ -312,6 +312,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            AutoSize = true;
             ClientSize = new Size(1094, 749);
             Controls.Add(groupBox1);
             Margin = new Padding(4, 3, 4, 3);

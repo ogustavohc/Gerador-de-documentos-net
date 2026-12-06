@@ -133,7 +133,7 @@
             txtTelefone.Margin = new Padding(4, 3, 4, 3);
             txtTelefone.Name = "txtTelefone";
             txtTelefone.Size = new Size(224, 23);
-            txtTelefone.TabIndex = 3;
+            txtTelefone.TabIndex = 6;
             // 
             // label3
             // 
@@ -151,7 +151,7 @@
             txtEmail.Margin = new Padding(4, 3, 4, 3);
             txtEmail.Name = "txtEmail";
             txtEmail.Size = new Size(224, 23);
-            txtEmail.TabIndex = 5;
+            txtEmail.TabIndex = 7;
             // 
             // lblData
             // 
@@ -179,7 +179,7 @@
             txtProduto.Margin = new Padding(4, 3, 4, 3);
             txtProduto.Name = "txtProduto";
             txtProduto.Size = new Size(224, 23);
-            txtProduto.TabIndex = 8;
+            txtProduto.TabIndex = 17;
             // 
             // txtValor
             // 
@@ -187,7 +187,7 @@
             txtValor.Margin = new Padding(4, 3, 4, 3);
             txtValor.Name = "txtValor";
             txtValor.Size = new Size(224, 23);
-            txtValor.TabIndex = 9;
+            txtValor.TabIndex = 18;
             // 
             // label6
             // 
@@ -215,7 +215,7 @@
             txtQTD.Margin = new Padding(4, 3, 4, 3);
             txtQTD.Name = "txtQTD";
             txtQTD.Size = new Size(224, 23);
-            txtQTD.TabIndex = 12;
+            txtQTD.TabIndex = 19;
             // 
             // listBoxProdutos
             // 
@@ -253,7 +253,7 @@
             btnAdicionar.Margin = new Padding(4, 3, 4, 3);
             btnAdicionar.Name = "btnAdicionar";
             btnAdicionar.Size = new Size(82, 37);
-            btnAdicionar.TabIndex = 16;
+            btnAdicionar.TabIndex = 20;
             btnAdicionar.Text = "Adicionar";
             btnAdicionar.UseVisualStyleBackColor = true;
             btnAdicionar.Click += btnAdicionar_Click;
@@ -264,7 +264,7 @@
             btnLimparLista.Margin = new Padding(4, 3, 4, 3);
             btnLimparLista.Name = "btnLimparLista";
             btnLimparLista.Size = new Size(82, 37);
-            btnLimparLista.TabIndex = 17;
+            btnLimparLista.TabIndex = 21;
             btnLimparLista.Text = "Limpar lista";
             btnLimparLista.UseVisualStyleBackColor = true;
             btnLimparLista.Click += btnLimparLista_Click;
@@ -284,13 +284,14 @@
             btnGerarOrc.Location = new Point(3, 3);
             btnGerarOrc.Name = "btnGerarOrc";
             btnGerarOrc.Size = new Size(109, 38);
-            btnGerarOrc.TabIndex = 19;
+            btnGerarOrc.TabIndex = 28;
             btnGerarOrc.Text = "Gerar";
             btnGerarOrc.UseVisualStyleBackColor = true;
             btnGerarOrc.Click += btnGerarOrc_Click;
             // 
             // groupBox1
             // 
+            groupBox1.AutoSize = true;
             groupBox1.BackColor = Color.Transparent;
             groupBox1.Controls.Add(btnImportarCliente);
             groupBox1.Controls.Add(txtCNPJ);
@@ -318,7 +319,7 @@
             groupBox1.Location = new Point(3, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(287, 592);
-            groupBox1.TabIndex = 20;
+            groupBox1.TabIndex = 2;
             groupBox1.TabStop = false;
             groupBox1.Text = "Dados do cliente";
             // 
@@ -338,7 +339,7 @@
             txtCNPJ.Margin = new Padding(4, 3, 4, 3);
             txtCNPJ.Name = "txtCNPJ";
             txtCNPJ.Size = new Size(224, 23);
-            txtCNPJ.TabIndex = 25;
+            txtCNPJ.TabIndex = 9;
             txtCNPJ.TextChanged += txtCNPJ_TextChanged;
             // 
             // label14
@@ -357,7 +358,7 @@
             txtCEP.Margin = new Padding(4, 3, 4, 3);
             txtCEP.Name = "txtCEP";
             txtCEP.Size = new Size(224, 23);
-            txtCEP.TabIndex = 23;
+            txtCEP.TabIndex = 8;
             txtCEP.TextChanged += txtCEP_TextChanged;
             // 
             // label13
@@ -377,14 +378,14 @@
             cbEstado.Location = new Point(7, 287);
             cbEstado.Name = "cbEstado";
             cbEstado.Size = new Size(224, 23);
-            cbEstado.TabIndex = 22;
+            cbEstado.TabIndex = 5;
             // 
             // btnCadastroCliente
             // 
             btnCadastroCliente.Location = new Point(8, 539);
             btnCadastroCliente.Name = "btnCadastroCliente";
             btnCadastroCliente.Size = new Size(109, 50);
-            btnCadastroCliente.TabIndex = 21;
+            btnCadastroCliente.TabIndex = 26;
             btnCadastroCliente.Text = "Cadastrar cliente";
             btnCadastroCliente.UseVisualStyleBackColor = true;
             btnCadastroCliente.Click += btnCadastroCliente_Click;
@@ -405,7 +406,7 @@
             txtCidade.Margin = new Padding(4, 3, 4, 3);
             txtCidade.Name = "txtCidade";
             txtCidade.Size = new Size(224, 23);
-            txtCidade.TabIndex = 8;
+            txtCidade.TabIndex = 4;
             // 
             // label4
             // 
@@ -423,7 +424,7 @@
             txtBairro.Margin = new Padding(4, 3, 4, 3);
             txtBairro.Name = "txtBairro";
             txtBairro.Size = new Size(224, 23);
-            txtBairro.TabIndex = 6;
+            txtBairro.TabIndex = 3;
             // 
             // label10
             // 
@@ -441,7 +442,7 @@
             txtRua.Margin = new Padding(4, 3, 4, 3);
             txtRua.Name = "txtRua";
             txtRua.Size = new Size(224, 23);
-            txtRua.TabIndex = 4;
+            txtRua.TabIndex = 2;
             // 
             // label9
             // 
@@ -459,7 +460,7 @@
             txtCPF.Margin = new Padding(4, 3, 4, 3);
             txtCPF.Name = "txtCPF";
             txtCPF.Size = new Size(224, 23);
-            txtCPF.TabIndex = 2;
+            txtCPF.TabIndex = 1;
             txtCPF.TextChanged += txtCPF_TextChanged;
             // 
             // lblCPF
@@ -477,7 +478,7 @@
             rtbComentarios.Location = new Point(21, 512);
             rtbComentarios.Name = "rtbComentarios";
             rtbComentarios.Size = new Size(518, 35);
-            rtbComentarios.TabIndex = 21;
+            rtbComentarios.TabIndex = 25;
             rtbComentarios.Text = "";
             // 
             // label12
@@ -511,6 +512,7 @@
             // 
             // gbProdutos
             // 
+            gbProdutos.AutoSize = true;
             gbProdutos.Controls.Add(label12);
             gbProdutos.Controls.Add(rtbComentarios);
             gbProdutos.Controls.Add(ckbDataExp);
@@ -532,7 +534,7 @@
             gbProdutos.Location = new Point(537, 3);
             gbProdutos.Name = "gbProdutos";
             gbProdutos.Size = new Size(662, 592);
-            gbProdutos.TabIndex = 25;
+            gbProdutos.TabIndex = 3;
             gbProdutos.TabStop = false;
             gbProdutos.Text = "Produtos e Serviços";
             // 
@@ -551,11 +553,12 @@
             rtbDescTecnica.Location = new Point(25, 304);
             rtbDescTecnica.Name = "rtbDescTecnica";
             rtbDescTecnica.Size = new Size(518, 87);
-            rtbDescTecnica.TabIndex = 26;
+            rtbDescTecnica.TabIndex = 22;
             rtbDescTecnica.Text = "";
             // 
             // groupBox2
             // 
+            groupBox2.AutoSize = true;
             groupBox2.Controls.Add(txtValorImposto);
             groupBox2.Controls.Add(label20);
             groupBox2.Controls.Add(cbImpostoIncluso);
@@ -583,7 +586,7 @@
             txtValorImposto.Margin = new Padding(4, 3, 4, 3);
             txtValorImposto.Name = "txtValorImposto";
             txtValorImposto.Size = new Size(208, 23);
-            txtValorImposto.TabIndex = 34;
+            txtValorImposto.TabIndex = 16;
             // 
             // label20
             // 
@@ -601,7 +604,7 @@
             cbImpostoIncluso.Location = new Point(7, 263);
             cbImpostoIncluso.Name = "cbImpostoIncluso";
             cbImpostoIncluso.Size = new Size(111, 19);
-            cbImpostoIncluso.TabIndex = 27;
+            cbImpostoIncluso.TabIndex = 15;
             cbImpostoIncluso.Text = "Imposto Incluso\r\n";
             cbImpostoIncluso.UseVisualStyleBackColor = true;
             cbImpostoIncluso.CheckedChanged += cbImpostoIncluso_CheckedChanged;
@@ -612,7 +615,7 @@
             txtValorFrete.Margin = new Padding(4, 3, 4, 3);
             txtValorFrete.Name = "txtValorFrete";
             txtValorFrete.Size = new Size(208, 23);
-            txtValorFrete.TabIndex = 27;
+            txtValorFrete.TabIndex = 14;
             // 
             // label19
             // 
@@ -641,7 +644,7 @@
             dtpPrazo.MinDate = new DateTime(2026, 1, 7, 0, 0, 0, 0);
             dtpPrazo.Name = "dtpPrazo";
             dtpPrazo.Size = new Size(224, 22);
-            dtpPrazo.TabIndex = 27;
+            dtpPrazo.TabIndex = 13;
             // 
             // label17
             // 
@@ -659,7 +662,7 @@
             btnSUBParcelas.Location = new Point(65, 110);
             btnSUBParcelas.Name = "btnSUBParcelas";
             btnSUBParcelas.Size = new Size(26, 17);
-            btnSUBParcelas.TabIndex = 31;
+            btnSUBParcelas.TabIndex = 12;
             btnSUBParcelas.Text = "V";
             btnSUBParcelas.UseVisualStyleBackColor = true;
             btnSUBParcelas.Click += btnSUBParcelas_Click;
@@ -669,7 +672,7 @@
             btnADDParcela.Location = new Point(33, 110);
             btnADDParcela.Name = "btnADDParcela";
             btnADDParcela.Size = new Size(26, 17);
-            btnADDParcela.TabIndex = 30;
+            btnADDParcela.TabIndex = 11;
             btnADDParcela.Text = "^\r\n";
             btnADDParcela.UseVisualStyleBackColor = true;
             btnADDParcela.Click += btnADDParcela_Click;
@@ -690,7 +693,7 @@
             cbFormaPagamento.Location = new Point(6, 44);
             cbFormaPagamento.Name = "cbFormaPagamento";
             cbFormaPagamento.Size = new Size(207, 23);
-            cbFormaPagamento.TabIndex = 28;
+            cbFormaPagamento.TabIndex = 10;
             // 
             // label16
             // 
@@ -707,7 +710,7 @@
             btnSalvarOrc.Location = new Point(136, 3);
             btnSalvarOrc.Name = "btnSalvarOrc";
             btnSalvarOrc.Size = new Size(109, 38);
-            btnSalvarOrc.TabIndex = 27;
+            btnSalvarOrc.TabIndex = 29;
             btnSalvarOrc.Text = "Salvar orçamento";
             btnSalvarOrc.UseVisualStyleBackColor = true;
             btnSalvarOrc.Click += btnSalvarOrc_Click;
@@ -759,23 +762,25 @@
             // 
             // tableLayoutPanel3
             // 
+            tableLayoutPanel3.AutoSize = true;
             tableLayoutPanel3.ColumnCount = 2;
             tableLayoutPanel3.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 11.0190554F));
             tableLayoutPanel3.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 88.98094F));
             tableLayoutPanel3.Controls.Add(btnSalvarOrc, 1, 0);
             tableLayoutPanel3.Controls.Add(btnGerarOrc, 0, 0);
             tableLayoutPanel3.Dock = DockStyle.Bottom;
-            tableLayoutPanel3.Location = new Point(0, 650);
+            tableLayoutPanel3.Location = new Point(0, 661);
             tableLayoutPanel3.Name = "tableLayoutPanel3";
             tableLayoutPanel3.RowCount = 1;
             tableLayoutPanel3.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
-            tableLayoutPanel3.Size = new Size(1207, 55);
+            tableLayoutPanel3.Size = new Size(1207, 44);
             tableLayoutPanel3.TabIndex = 32;
             // 
             // ORCform
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            AutoSize = true;
             BackColor = Color.RosyBrown;
             ClientSize = new Size(1207, 705);
             Controls.Add(tableLayoutPanel3);
@@ -795,8 +800,10 @@
             tableLayoutPanel1.ResumeLayout(false);
             tableLayoutPanel1.PerformLayout();
             tableLayoutPanel2.ResumeLayout(false);
+            tableLayoutPanel2.PerformLayout();
             tableLayoutPanel3.ResumeLayout(false);
             ResumeLayout(false);
+            PerformLayout();
 
         }
 

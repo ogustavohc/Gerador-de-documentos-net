@@ -357,6 +357,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            AutoSize = true;
             ClientSize = new Size(1226, 749);
             Controls.Add(txtBusca);
             Controls.Add(tableLayoutPanel1);

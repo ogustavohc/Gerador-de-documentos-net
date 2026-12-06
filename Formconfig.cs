@@ -66,6 +66,7 @@ namespace Gerador_de_Documentos_net
                 Messages.Confirmacao("Informações salvas com sucesso");
 
             }
+            this.Close();
 
         }
 

@@ -79,7 +79,7 @@
             btnConfig.Margin = new Padding(4, 3, 4, 3);
             btnConfig.Name = "btnConfig";
             btnConfig.Size = new Size(211, 78);
-            btnConfig.TabIndex = 1;
+            btnConfig.TabIndex = 0;
             btnConfig.Text = "Configurações";
             btnConfig.UseVisualStyleBackColor = true;
             btnConfig.Click += btnConfig_Click;
